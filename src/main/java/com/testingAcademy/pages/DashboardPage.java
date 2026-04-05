@@ -1,8 +1,6 @@
 package com.testingAcademy.pages;
 
 import com.testingAcademy.base.BasePage;
-import com.testingAcademy.utils.WaitUtils;
-import net.bytebuddy.implementation.bind.annotation.Super;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
